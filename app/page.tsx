@@ -3,8 +3,8 @@ import GiftClient from '@/components/GiftClient'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Happy Birthday habiby! 🎂',
-  description: 'A special birthday message for habiby',
+  title: 'Happy Birthday ahmed! 🎂',
+  description: 'A special birthday message for ahmed ',
 }
 
 export default function Home() {

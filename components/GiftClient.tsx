@@ -285,7 +285,8 @@ export default function GiftClient({ data }: Props) {
           <div className="crown-icon">👑</div>
           <div className="dots">• • •</div>
           <p className="description">
-            "Today is a day as beautiful as you are. I've prepared a little digital surprise to celebrate your special moment."
+            "هناك أمرٌ جميلٌ ينتظرك بلهفة ..❤️
+مفاجأة صغيرة ، علّها تليقُ بفرحة يومك .."
           </p>
           <button className="btn-primary" onClick={() => scrollTo('cake')}>
             Start the Celebration 🎁
@@ -339,7 +340,7 @@ export default function GiftClient({ data }: Props) {
             </>
           ) : (
             <>
-              <h2 className="gift-title" style={{ marginBottom: '1rem' }}>Happy Birthday, habiby! 🎂</h2>
+              <h2 className="gift-title" style={{ marginBottom: '1rem' }}>Happy Birthday, Ahmed! 🎂</h2>
               <p className="description">
                 May all your wishes and dreams come true this year! ✨
               </p>
