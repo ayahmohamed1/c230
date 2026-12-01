@@ -326,7 +326,8 @@ export default function GiftClient({ data }: Props) {
             <>
               <h2 className="gift-title">Make a wish, <span>{data.name}</span> 👑</h2>
               <p className="description">
-                Take a deep breath, make a heartfelt wish, and blow out the candle!
+                عمراً كاملاً يشبه قلبك ..❤️
+تمنيٰ وأطفئ الشمعة ..
               </p>
               <button
                 className="btn-primary"
